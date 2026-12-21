@@ -75,7 +75,8 @@ the same week, and keep this table current when a copy is added or moved.
 
 | Repository | What | Where | Status |
 |---|---|---|---|
-| netrics-so/netrics | Web app favicon, app icons, logo in the shell, accent colour | apps/web | planned |
+| netrics-so/netrics | Logo component (`netrics-horizontal`, `-on-dark`, `netrics-symbol`, `-paper`, `-small`, `netrics-board`, `-paper`) with a checksum manifest; colours as `--brand-*` tokens | packages/ui/src/brand, packages/ui/src/styles/tokens.css | in use on the web redesign branch (milestone 18), on main with it |
+| netrics-so/netrics | Web app favicon (`favicon.svg`, `favicon.ico`) and apple-touch icon | apps/web/src/app (`icon.svg`, `favicon.ico`, `apple-icon.png`) | in use on the web redesign branch (milestone 18), on main with it |
 | netrics-so/netrics | tvOS app icon (layered), top shelf, colours | apps/tvos | planned |
 | netrics-so/website | Favicon, apple-touch icon, OG image, header logo, accent colour | public/, src/app | planned |
 | netrics-so/tv | Favicon, logo on the pairing page | | planned |
