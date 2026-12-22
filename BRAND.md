@@ -75,7 +75,8 @@ the same week, and keep this table current when a copy is added or moved.
 
 | Repository | What | Where | Status |
 |---|---|---|---|
-| netrics-so/netrics | Web app favicon, app icons, logo in the shell, accent colour | apps/web | planned |
+| netrics-so/netrics | Logo component: `assets/svg/netrics-horizontal.svg`, `netrics-horizontal-on-dark.svg`, `netrics-symbol.svg`, `netrics-symbol-paper.svg`, `netrics-symbol-small.svg`, `netrics-board.svg`, `netrics-board-paper.svg`; `assets/motion/netrics-flip.svg` (the board's flip follows it); checksums in a manifest; the four colours as `--brand-*` tokens | packages/ui/src/brand (motion file in `motion/`), packages/ui/src/styles/tokens.css | pending in netrics-so/netrics#1347 (web redesign branch, milestone 18); on main when the redesign merges |
+| netrics-so/netrics | Web app icons: `assets/web/favicon.svg`, `assets/web/favicon.ico`, `assets/web/apple-touch-icon.png` | apps/web/src/app (as `icon.svg`, `favicon.ico`, `apple-icon.png`) | pending in netrics-so/netrics#1347 (web redesign branch, milestone 18); on main when the redesign merges |
 | netrics-so/netrics | tvOS app icon (layered), top shelf, colours | apps/tvos | planned |
 | netrics-so/website | Favicon, apple-touch icon, OG image, header logo, accent colour | public/, src/app | planned |
 | netrics-so/tv | Favicon, logo on the pairing page | | planned |
